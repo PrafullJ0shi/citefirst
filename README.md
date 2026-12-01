@@ -74,6 +74,8 @@ node src/cli.js draft --market 0xbb26... --as-of 2026-12-01 --fact "..." --link 
 node src/cli.js submit --file draft.json --dry-run
 ```
 
+Use PowerShell 7 for the `>` redirect, so `draft.json` is written as UTF-8.
+
 Submitting needs a Mainnet key from [api-access.delphi.fyi](https://api-access.delphi.fyi), kept
 out of the repository:
 
