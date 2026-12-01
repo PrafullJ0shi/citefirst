@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+*.priv
+secrets/
+.DS_Store
