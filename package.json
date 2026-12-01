@@ -1,0 +1,13 @@
+{
+  "name": "citefirst",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Delphi evidence agent that only submits a dated fact with a source.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/agent.test.js",
+    "markets": "node src/cli.js markets",
+    "check": "node src/cli.js check"
+  }
+}

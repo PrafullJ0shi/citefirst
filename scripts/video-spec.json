@@ -1,0 +1,38 @@
+{
+  "accent": "#1F3D4A",
+  "display": "Gabarito",
+  "text": "Atkinson Hyperlegible",
+  "mono": "IBM Plex Mono",
+  "foot": "citefirst  \u00b7  Delphi  \u00b7  dated facts with a source",
+  "slides": [
+    {
+      "title": "citefirst",
+      "body": "An evidence agent for Delphi markets. It only submits a dated fact with a source. It needs a Mainnet API key, and no private key.",
+      "seconds": 7
+    },
+    {
+      "title": "Where the key goes",
+      "body": "Sign in at delphi.fyi, register on DoraHacks with the Delphi wallet, then create a Mainnet key at api-access.delphi.fyi. Put it in /workspace/secrets/delphi_api_key (mode 600, one line) or in DELPHI_API_ACCESS_KEY. The agent never prints it.",
+      "seconds": 8
+    },
+    {
+      "title": "Tests",
+      "body": "The suite covers key loading and redaction, the market sieve, draft validation, and a dry-run submit that sends nothing.",
+      "cmd": "node --test tests/agent.test.js",
+      "output": "citefirst   3 passed   0 failed",
+      "seconds": 6
+    },
+    {
+      "title": "The demo page",
+      "body": "The public page lists a snapshot of open mid-range markets. It does not hold a key and it does not send evidence.",
+      "image": "/workspace/hackathons/citefirst/docs/assets/demo.png",
+      "seconds": 8,
+      "max_h": 620
+    },
+    {
+      "title": "What has not been done",
+      "body": "No evidence has been submitted. Terms are not accepted automatically. The agent will not invent a fact. Prizes need 10 judged submissions across at least 3 markets by 11 December 2026, 10:30 PM IST.",
+      "seconds": 8
+    }
+  ]
+}
