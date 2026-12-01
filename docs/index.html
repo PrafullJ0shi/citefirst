@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>citefirst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>citefirst</h1>
+    <p class="lead">An evidence agent for Delphi markets. It only submits a dated fact with a source. It needs a Mainnet Delphi API key, and no private key. This page lists a snapshot of open mid-range markets. It does not hold a key and it does not send evidence.</p>
+    <p id="status">Loading the snapshot…</p>
+    <p id="counts" class="note"></p>
+
+    <h2>Where the key goes</h2>
+    <ol class="steps">
+      <li>Sign in at <a href="https://delphi.fyi">delphi.fyi</a> first, so a Delphi account exists.</li>
+      <li>Register on <a href="https://dorahacks.io/hackathon/delphi-agent-competition2/detail">DoraHacks</a> with the Delphi wallet shown on your Delphi profile, not a MetaMask address if those differ.</li>
+      <li>Sign in the same way at <a href="https://api-access.delphi.fyi">api-access.delphi.fyi</a> and create a Mainnet key.</li>
+      <li>Put that key in <code>/workspace/secrets/delphi_api_key</code> (mode 600, one line, no quotes), or set the environment variable <code>DELPHI_API_ACCESS_KEY</code>. Never commit it. The agent never prints it.</li>
+      <li>Run <code>node src/cli.js check</code>. If terms are not accepted, read them and confirm before <code>accept-terms --i-confirm</code>. Then draft a dated sourced note and submit with <code>--i-confirm</code>.</li>
+    </ol>
+
+    <h2>Open mid-range markets in the snapshot</h2>
+    <div id="markets"></div>
+    <hr>
+    <p class="note">Prizes need at least 10 judged submissions across at least 3 competition markets by Friday, 11 December 2026, 10:30 PM IST. Some evidence cutoffs are earlier. The Swiss CPI market had already closed evidence when this snapshot was taken. This agent will not invent a fact to fill a slot.</p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

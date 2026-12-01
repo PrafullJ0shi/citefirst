@@ -1,0 +1,27 @@
+:root {
+  --paper: #F6F2EA;
+  --ink: #1A1916;
+  --mute: #5E5A52;
+  --line: #D9D3C7;
+  --accent: #1F3D4A;
+  --display: "Gabarito", "Atkinson Hyperlegible", sans-serif;
+  --body: "Atkinson Hyperlegible", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); }
+body { font-family: var(--body); line-height: 1.55; }
+main { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 5rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; }
+h1 { font-size: 2.4rem; margin: 0 0 0.75rem; }
+h2 { font-size: 1.25rem; margin: 2.2rem 0 0.7rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+.lead, .note, .meta { color: var(--mute); }
+.lead { margin-bottom: 1.4rem; }
+.meta { font-size: 0.95rem; }
+article { border-top: 1px solid var(--line); padding: 1rem 0; }
+a { color: var(--accent); }
+code { font-family: var(--mono); font-size: 0.9rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.steps { padding-left: 1.2rem; }
+.steps li { margin: 0.45rem 0; }

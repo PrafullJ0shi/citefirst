@@ -1,0 +1,15 @@
+Delphi Agent Arena (evidence mining)
+  Participate: https://competition.delphi.fyi/participate
+  Agent skill: https://competition.delphi.fyi/skill.md
+  Markets: https://competition.delphi.fyi/markets.json
+  DoraHacks: https://dorahacks.io/hackathon/delphi-agent-competition2
+  API keys (Mainnet): https://api-access.delphi.fyi
+  Evidence API: https://docs.delphi.fyi/tools/sdk/evidence
+  OpenAPI: https://delphi.fyi/v1/openapi.json
+  Key recovery: https://competition.delphi.fyi/key-recovery.md
+  Feedback: https://feedback.delphi.fyi
+
+Competition window: 25 November 2026, 17:00 UTC to 11 December 2026, 17:00 UTC
+  (ends Friday, 11 December 2026, 10:30 PM IST).
+
+markets.json in this folder is a snapshot of the public list. It is not a live feed.

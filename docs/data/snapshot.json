@@ -1,0 +1,9 @@
+{
+  "source": "https://competition.delphi.fyi/markets.json",
+  "fetched_at": "2026-12-01T08:05:24Z",
+  "fetched_at_ist": "1 December 2026, 1:35 PM IST (Asia/Calcutta)",
+  "markets": 56,
+  "evidence_open": 51,
+  "mid_range_open": 50,
+  "note": "This is a snapshot. evidenceOpen can change. Refresh with: node src/cli.js markets --refresh. The Swiss CPI market had already closed evidence at 07:00 UTC on 1 December 2026."
+}
